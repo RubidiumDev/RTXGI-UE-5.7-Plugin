@@ -1023,7 +1023,6 @@ static void GetTexturePixelsStep2_RenderThread(
 	texturePixels.Desc.Stride = DstRowBytes;
 	texturePixels.Pixels.AddZeroed(texturePixels.Desc.Height * DstRowBytes);
 
-	// Copy row by row to strip GPU pitch padding
 	for (int32 Row = 0; Row < (int32)texturePixels.Desc.Height; Row++)
 	{
 		FMemory::Memcpy(
